@@ -1,0 +1,9 @@
+{
+  "name": "dao-proposal-guard-genlayer",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "DaoProposalGuard GenLayer Intelligent Contract",
+  "scripts": { "deploy": "node scripts/deploy.mjs" },
+  "dependencies": { "genlayer-js": "latest" }
+}
